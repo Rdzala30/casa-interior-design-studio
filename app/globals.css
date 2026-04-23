@@ -1,0 +1,63 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-casa-primary: #F5F1EC;
+  --color-casa-gold: #C8A96A;
+  --color-casa-dark: #2B2B2B;
+  --color-casa-taupe: #9A8C7A;
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
+
+body {
+  @apply bg-casa-primary text-casa-dark;
+}
+
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(200, 169, 106, 0.2);
+  }
+  
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem 2.5rem;
+    background: var(--color-casa-dark);
+    color: var(--color-casa-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 0;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-btn:hover {
+    background: var(--color-casa-gold);
+    color: var(--color-casa-dark);
+  }
+  
+  .cta-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: transparent;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 0;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+  }
+}
